@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Xcode personal settings
+xcuserdata/
+*.xcuserstate
+
+# Build output
+DerivedData/
+build/
+.build/
+
+# Swift Package Manager
+.swiftpm/
+Package.resolved~
+
+# Temporary files
+*.tmp
+*.swp
+
+
